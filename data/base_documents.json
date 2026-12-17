@@ -1,0 +1,112 @@
+[
+  {
+    "id": "kb-01",
+    "title": "Resetting your login credentials",
+    "text": "If you cannot sign in to the employee portal, reset your password from the sign-in page using the 'Forgot password' link. You will receive a one-time code on your registered phone. After resetting, set up two-factor verification with the Authenticator app before you can access email and payroll."
+  },
+  {
+    "id": "kb-02",
+    "title": "Single sign-on for third-party tools",
+    "text": "Most internal tools such as Slack, Jira and Confluence use single sign-on through Okta. Open the Okta dashboard and click the tool's tile. If a tile is missing, raise an access request with IT."
+  },
+  {
+    "id": "kb-03",
+    "title": "SKU-7742X commercial blender specifications",
+    "text": "SKU-7742X is a 2.2 kW commercial blender with a 3-litre BPA-free jar, 10 speed settings and a pulse mode. The jar is rated for liquids up to 90 degrees Celsius, so hot soups can be blended safely with the vented lid. Warranty: 2 years on the motor."
+  },
+  {
+    "id": "kb-04",
+    "title": "SKU-7724X hand mixer specifications",
+    "text": "SKU-7724X is a 400 W handheld mixer with 5 speeds, two beaters and a dough hook. Designed for home bakers. Not suitable for hot liquids. Warranty: 1 year."
+  },
+  {
+    "id": "kb-05",
+    "title": "Toaster X-500 product sheet",
+    "text": "The Toaster X-500 is a four-slot stainless steel kitchen appliance with defrost, reheat and bagel modes. Crumb tray is removable for cleaning. Ideal for cafes and small restaurant kitchens."
+  },
+  {
+    "id": "kb-06",
+    "title": "Error E_CONN_REFUSED",
+    "text": "E_CONN_REFUSED means the client reached the host but nothing was listening on the port, usually 5432 for the Postgres database. Check that the database service is running with 'systemctl status postgresql' and that the firewall allows the port."
+  },
+  {
+    "id": "kb-07",
+    "title": "Error E_TIMEOUT_DB",
+    "text": "E_TIMEOUT_DB is raised when a database query takes longer than 30 seconds. It usually points to a missing index or a locked table. Look at slow query logs and kill long-running transactions before retrying."
+  },
+  {
+    "id": "kb-08",
+    "title": "Network setup guide",
+    "text": "This guide explains how office networking works: Wi-Fi access points, VLANs for each floor, firewall rules and how to connect a new server to the network. Contact the network team for new cabling."
+  },
+  {
+    "id": "kb-09",
+    "title": "General troubleshooting checklist",
+    "text": "When an application stops working, first restart it, then check your internet connection, clear the cache and look for recent updates. If the problem continues, collect screenshots and open a support ticket."
+  },
+  {
+    "id": "kb-10",
+    "title": "WCAG compliance checklist for web pages",
+    "text": "All customer-facing web pages must meet WCAG 2.2 level AA. Text needs a contrast ratio of at least 4.5:1, every image needs alt text, all features must work with a keyboard, and videos need captions."
+  },
+  {
+    "id": "kb-11",
+    "title": "Office accessibility and building access",
+    "text": "Our Bangalore office has wheelchair ramps at both entrances, accessible restrooms on every floor and lifts with braille buttons. Visitors needing assistance can inform reception in advance."
+  },
+  {
+    "id": "kb-12",
+    "title": "Annual compliance training",
+    "text": "Every employee must finish the yearly compliance training on data protection, GDPR, anti-bribery and the code of conduct by 31 March. Managers receive a report of incomplete modules."
+  },
+  {
+    "id": "kb-13",
+    "title": "Invoice approvals - finance contacts",
+    "text": "Invoices above 5 lakh rupees need sign-off from John Smith in accounting before payment. Smaller invoices are approved by the team manager. Send invoices to ap@acme.example with the purchase order number."
+  },
+  {
+    "id": "kb-14",
+    "title": "Smith and Co vendor onboarding",
+    "text": "Smith and Co is our logistics vendor. New vendors like Smith and Co must submit tax registration, bank details and a signed contract before the first purchase order is raised."
+  },
+  {
+    "id": "kb-15",
+    "title": "Month-end close process",
+    "text": "The accounting team closes the books in the first five working days of each month: reconciling bank statements, booking accruals and reviewing the general ledger."
+  },
+  {
+    "id": "kb-16",
+    "title": "Expense reimbursement policy",
+    "text": "Submit receipts for travel, hotel stays and client meals within 30 days through the expense tool. Approved claims are reimbursed with your next salary. Economy flights only unless the trip exceeds 6 hours."
+  },
+  {
+    "id": "kb-17",
+    "title": "Remote work policy",
+    "text": "Employees may work from home up to three days a week with their manager's agreement. Core collaboration hours are 11:00 to 16:00 IST. Home internet costs are covered up to 1,000 rupees a month."
+  },
+  {
+    "id": "kb-18",
+    "title": "Leave policy",
+    "text": "Full-time employees receive 24 days of annual leave per year plus 12 public holidays. Up to 10 unused days carry over to the next year. Sick leave is separate and does not need advance approval."
+  },
+  {
+    "id": "kb-19",
+    "title": "Laptop and hardware refresh",
+    "text": "Laptops are replaced every three years, or sooner if damaged or faulty. Raise a hardware request in the IT portal; a replacement device is usually shipped within five working days."
+  },
+  {
+    "id": "kb-20",
+    "title": "VPN setup with GlobalProtect",
+    "text": "Install the GlobalProtect client, enter the portal address vpn.acme.example and sign in with your company account. The VPN is required to reach internal dashboards from outside the office."
+  },
+  {
+    "id": "kb-21",
+    "title": "Project PRJ-1042 status: data warehouse migration",
+    "text": "PRJ-1042 moves the reporting warehouse from on-prem Hadoop to the cloud. Phase 1 (ingestion pipelines) is complete; phase 2 (dashboards) is planned to go live in February."
+  },
+  {
+    "id": "kb-22",
+    "title": "Data retention policy",
+    "text": "Application logs are kept for 90 days and then deleted automatically. Financial records are retained for 8 years as required by law. Backups are encrypted and stored in a separate region."
+  }
+]

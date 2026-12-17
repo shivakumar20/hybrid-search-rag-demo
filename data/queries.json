@@ -1,0 +1,152 @@
+[
+ {
+  "query": "SKU-7422W specifications",
+  "relevant": "hard-052",
+  "type": "keyword"
+ },
+ {
+  "query": "SKU-7722V specifications",
+  "relevant": "hard-045",
+  "type": "keyword"
+ },
+ {
+  "query": "SKU-7274W specifications",
+  "relevant": "hard-034",
+  "type": "keyword"
+ },
+ {
+  "query": "SKU-7274Y specifications",
+  "relevant": "hard-030",
+  "type": "keyword"
+ },
+ {
+  "query": "ERR-5013",
+  "relevant": "hard-062",
+  "type": "keyword"
+ },
+ {
+  "query": "ERR-5045",
+  "relevant": "hard-094",
+  "type": "keyword"
+ },
+ {
+  "query": "ERR-5025",
+  "relevant": "hard-074",
+  "type": "keyword"
+ },
+ {
+  "query": "PRJ-1050 status",
+  "relevant": "hard-106",
+  "type": "keyword"
+ },
+ {
+  "query": "PRJ-1072 status",
+  "relevant": "hard-128",
+  "type": "keyword"
+ },
+ {
+  "query": "PRJ-1051 status",
+  "relevant": "hard-107",
+  "type": "keyword"
+ },
+ {
+  "query": "How do I authenticate?",
+  "relevant": "kb-01",
+  "type": "semantic"
+ },
+ {
+  "query": "How do I get paid back for a work trip?",
+  "relevant": "kb-16",
+  "type": "semantic"
+ },
+ {
+  "query": "Am I allowed to do my job remotely on Fridays?",
+  "relevant": "kb-17",
+  "type": "semantic"
+ },
+ {
+  "query": "How much holiday time off am I entitled to?",
+  "relevant": "kb-18",
+  "type": "semantic"
+ },
+ {
+  "query": "My computer is broken, can I get a new one?",
+  "relevant": "kb-19",
+  "type": "semantic"
+ },
+ {
+  "query": "How long do we keep old server records?",
+  "relevant": "kb-22",
+  "type": "semantic"
+ },
+ {
+  "query": "Can someone who uses a wheelchair get into the building?",
+  "relevant": "kb-11",
+  "type": "semantic"
+ },
+ {
+  "query": "Do I have to take a course on privacy rules every year?",
+  "relevant": "kb-12",
+  "type": "semantic"
+ },
+ {
+  "query": "What paperwork does a new supplier have to hand in?",
+  "relevant": "kb-14",
+  "type": "semantic"
+ },
+ {
+  "query": "How quickly are accounts finalised after a month finishes?",
+  "relevant": "kb-15",
+  "type": "semantic"
+ },
+ {
+  "query": "What is the jar size of SKU-7422W?",
+  "relevant": "hard-052",
+  "type": "mixed"
+ },
+ {
+  "query": "How much liquid fits in the SKU-7274Y?",
+  "relevant": "hard-030",
+  "type": "mixed"
+ },
+ {
+  "query": "How powerful is the SKU-7722Z?",
+  "relevant": "hard-043",
+  "type": "mixed"
+ },
+ {
+  "query": "How long is the SKU-7274W motor covered for?",
+  "relevant": "hard-034",
+  "type": "mixed"
+ },
+ {
+  "query": "How long should I wait before trying again after ERR-5045?",
+  "relevant": "hard-094",
+  "type": "mixed"
+ },
+ {
+  "query": "Who should I contact about ERR-5048?",
+  "relevant": "hard-097",
+  "type": "mixed"
+ },
+ {
+  "query": "Which service causes ERR-5030?",
+  "relevant": "hard-079",
+  "type": "mixed"
+ },
+ {
+  "query": "Who is in charge of PRJ-1071?",
+  "relevant": "hard-127",
+  "type": "mixed"
+ },
+ {
+  "query": "When will PRJ-1082 be finished?",
+  "relevant": "hard-138",
+  "type": "mixed"
+ },
+ {
+  "query": "How much money does PRJ-1075 have?",
+  "relevant": "hard-131",
+  "type": "mixed"
+ }
+]

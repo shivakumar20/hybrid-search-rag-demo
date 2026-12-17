@@ -1,0 +1,802 @@
+[
+ {
+  "id": "kb-01",
+  "title": "Resetting your login credentials",
+  "text": "If you cannot sign in to the employee portal, reset your password from the sign-in page using the 'Forgot password' link. You will receive a one-time code on your registered phone. After resetting, set up two-factor verification with the Authenticator app before you can access email and payroll."
+ },
+ {
+  "id": "kb-02",
+  "title": "Single sign-on for third-party tools",
+  "text": "Most internal tools such as Slack, Jira and Confluence use single sign-on through Okta. Open the Okta dashboard and click the tool's tile. If a tile is missing, raise an access request with IT."
+ },
+ {
+  "id": "kb-03",
+  "title": "SKU-7742X commercial blender specifications",
+  "text": "SKU-7742X is a 2.2 kW commercial blender with a 3-litre BPA-free jar, 10 speed settings and a pulse mode. The jar is rated for liquids up to 90 degrees Celsius, so hot soups can be blended safely with the vented lid. Warranty: 2 years on the motor."
+ },
+ {
+  "id": "kb-04",
+  "title": "SKU-7724X hand mixer specifications",
+  "text": "SKU-7724X is a 400 W handheld mixer with 5 speeds, two beaters and a dough hook. Designed for home bakers. Not suitable for hot liquids. Warranty: 1 year."
+ },
+ {
+  "id": "kb-05",
+  "title": "Toaster X-500 product sheet",
+  "text": "The Toaster X-500 is a four-slot stainless steel kitchen appliance with defrost, reheat and bagel modes. Crumb tray is removable for cleaning. Ideal for cafes and small restaurant kitchens."
+ },
+ {
+  "id": "kb-06",
+  "title": "Error E_CONN_REFUSED",
+  "text": "E_CONN_REFUSED means the client reached the host but nothing was listening on the port, usually 5432 for the Postgres database. Check that the database service is running with 'systemctl status postgresql' and that the firewall allows the port."
+ },
+ {
+  "id": "kb-07",
+  "title": "Error E_TIMEOUT_DB",
+  "text": "E_TIMEOUT_DB is raised when a database query takes longer than 30 seconds. It usually points to a missing index or a locked table. Look at slow query logs and kill long-running transactions before retrying."
+ },
+ {
+  "id": "kb-08",
+  "title": "Network setup guide",
+  "text": "This guide explains how office networking works: Wi-Fi access points, VLANs for each floor, firewall rules and how to connect a new server to the network. Contact the network team for new cabling."
+ },
+ {
+  "id": "kb-09",
+  "title": "General troubleshooting checklist",
+  "text": "When an application stops working, first restart it, then check your internet connection, clear the cache and look for recent updates. If the problem continues, collect screenshots and open a support ticket."
+ },
+ {
+  "id": "kb-10",
+  "title": "WCAG compliance checklist for web pages",
+  "text": "All customer-facing web pages must meet WCAG 2.2 level AA. Text needs a contrast ratio of at least 4.5:1, every image needs alt text, all features must work with a keyboard, and videos need captions."
+ },
+ {
+  "id": "kb-11",
+  "title": "Office accessibility and building access",
+  "text": "Our Bangalore office has wheelchair ramps at both entrances, accessible restrooms on every floor and lifts with braille buttons. Visitors needing assistance can inform reception in advance."
+ },
+ {
+  "id": "kb-12",
+  "title": "Annual compliance training",
+  "text": "Every employee must finish the yearly compliance training on data protection, GDPR, anti-bribery and the code of conduct by 31 March. Managers receive a report of incomplete modules."
+ },
+ {
+  "id": "kb-13",
+  "title": "Invoice approvals - finance contacts",
+  "text": "Invoices above 5 lakh rupees need sign-off from John Smith in accounting before payment. Smaller invoices are approved by the team manager. Send invoices to ap@acme.example with the purchase order number."
+ },
+ {
+  "id": "kb-14",
+  "title": "Smith and Co vendor onboarding",
+  "text": "Smith and Co is our logistics vendor. New vendors like Smith and Co must submit tax registration, bank details and a signed contract before the first purchase order is raised."
+ },
+ {
+  "id": "kb-15",
+  "title": "Month-end close process",
+  "text": "The accounting team closes the books in the first five working days of each month: reconciling bank statements, booking accruals and reviewing the general ledger."
+ },
+ {
+  "id": "kb-16",
+  "title": "Expense reimbursement policy",
+  "text": "Submit receipts for travel, hotel stays and client meals within 30 days through the expense tool. Approved claims are reimbursed with your next salary. Economy flights only unless the trip exceeds 6 hours."
+ },
+ {
+  "id": "kb-17",
+  "title": "Remote work policy",
+  "text": "Employees may work from home up to three days a week with their manager's agreement. Core collaboration hours are 11:00 to 16:00 IST. Home internet costs are covered up to 1,000 rupees a month."
+ },
+ {
+  "id": "kb-18",
+  "title": "Leave policy",
+  "text": "Full-time employees receive 24 days of annual leave per year plus 12 public holidays. Up to 10 unused days carry over to the next year. Sick leave is separate and does not need advance approval."
+ },
+ {
+  "id": "kb-19",
+  "title": "Laptop and hardware refresh",
+  "text": "Laptops are replaced every three years, or sooner if damaged or faulty. Raise a hardware request in the IT portal; a replacement device is usually shipped within five working days."
+ },
+ {
+  "id": "kb-20",
+  "title": "VPN setup with GlobalProtect",
+  "text": "Install the GlobalProtect client, enter the portal address vpn.acme.example and sign in with your company account. The VPN is required to reach internal dashboards from outside the office."
+ },
+ {
+  "id": "kb-21",
+  "title": "Project PRJ-1042 status: data warehouse migration",
+  "text": "PRJ-1042 moves the reporting warehouse from on-prem Hadoop to the cloud. Phase 1 (ingestion pipelines) is complete; phase 2 (dashboards) is planned to go live in February."
+ },
+ {
+  "id": "kb-22",
+  "title": "Data retention policy",
+  "text": "Application logs are kept for 90 days and then deleted automatically. Financial records are retained for 8 years as required by law. Backups are encrypted and stored in a separate region."
+ },
+ {
+  "id": "hard-001",
+  "title": "SKU-7742Y commercial blender specifications",
+  "text": "SKU-7742Y is a 1.8 kW commercial blender with a 2-litre BPA-free jar, 10 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-002",
+  "title": "SKU-7742Z commercial blender specifications",
+  "text": "SKU-7742Z is a 2.0 kW commercial blender with a 3-litre BPA-free jar, 6 speed settings and a pulse mode. Warranty: 3 years on the motor."
+ },
+ {
+  "id": "hard-003",
+  "title": "SKU-7742K commercial blender specifications",
+  "text": "SKU-7742K is a 1.8 kW commercial blender with a 5-litre BPA-free jar, 6 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-004",
+  "title": "SKU-7742V commercial blender specifications",
+  "text": "SKU-7742V is a 1.8 kW commercial blender with a 3-litre BPA-free jar, 8 speed settings and a pulse mode. Warranty: 3 years on the motor."
+ },
+ {
+  "id": "hard-005",
+  "title": "SKU-7742W commercial blender specifications",
+  "text": "SKU-7742W is a 1.8 kW commercial blender with a 3-litre BPA-free jar, 12 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-006",
+  "title": "SKU-7724Y commercial blender specifications",
+  "text": "SKU-7724Y is a 2.4 kW commercial blender with a 4-litre BPA-free jar, 6 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-007",
+  "title": "SKU-7724Z commercial blender specifications",
+  "text": "SKU-7724Z is a 2.4 kW commercial blender with a 4-litre BPA-free jar, 10 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-008",
+  "title": "SKU-7724K commercial blender specifications",
+  "text": "SKU-7724K is a 2.0 kW commercial blender with a 4-litre BPA-free jar, 6 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-009",
+  "title": "SKU-7724V commercial blender specifications",
+  "text": "SKU-7724V is a 2.4 kW commercial blender with a 2-litre BPA-free jar, 10 speed settings and a pulse mode. Warranty: 2 years on the motor."
+ },
+ {
+  "id": "hard-010",
+  "title": "SKU-7724W commercial blender specifications",
+  "text": "SKU-7724W is a 2.2 kW commercial blender with a 2-litre BPA-free jar, 12 speed settings and a pulse mode. Warranty: 3 years on the motor."
+ },
+ {
+  "id": "hard-011",
+  "title": "SKU-7472X commercial blender specifications",
+  "text": "SKU-7472X is a 1.8 kW commercial blender with a 5-litre BPA-free jar, 6 speed settings and a pulse mode. Warranty: 3 years on the motor."
+ },
+ {
+  "id": "hard-012",
+  "title": "SKU-7472Y commercial blender specifications",
+  "text": "SKU-7472Y is a 2.2 kW commercial blender with a 4-litre BPA-free jar, 8 speed settings and a pulse mode. Warranty: 3 years on the motor."
+ },
+ {
+  "id": "hard-013",
+  "title": "SKU-7472Z commercial blender specifications",
+  "text": "SKU-7472Z is a 1.8 kW commercial blender with a 2-litre BPA-free jar, 8 speed settings and a pulse mode. Warranty: 2 years on the motor."
+ },
+ {
+  "id": "hard-014",
+  "title": "SKU-7472K commercial blender specifications",
+  "text": "SKU-7472K is a 1.8 kW commercial blender with a 3-litre BPA-free jar, 6 speed settings and a pulse mode. Warranty: 2 years on the motor."
+ },
+ {
+  "id": "hard-015",
+  "title": "SKU-7472V commercial blender specifications",
+  "text": "SKU-7472V is a 2.2 kW commercial blender with a 5-litre BPA-free jar, 10 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-016",
+  "title": "SKU-7472W commercial blender specifications",
+  "text": "SKU-7472W is a 2.2 kW commercial blender with a 4-litre BPA-free jar, 8 speed settings and a pulse mode. Warranty: 3 years on the motor."
+ },
+ {
+  "id": "hard-017",
+  "title": "SKU-7427X commercial blender specifications",
+  "text": "SKU-7427X is a 2.2 kW commercial blender with a 2-litre BPA-free jar, 8 speed settings and a pulse mode. Warranty: 3 years on the motor."
+ },
+ {
+  "id": "hard-018",
+  "title": "SKU-7427Y commercial blender specifications",
+  "text": "SKU-7427Y is a 2.0 kW commercial blender with a 3-litre BPA-free jar, 12 speed settings and a pulse mode. Warranty: 2 years on the motor."
+ },
+ {
+  "id": "hard-019",
+  "title": "SKU-7427Z commercial blender specifications",
+  "text": "SKU-7427Z is a 2.2 kW commercial blender with a 3-litre BPA-free jar, 10 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-020",
+  "title": "SKU-7427K commercial blender specifications",
+  "text": "SKU-7427K is a 2.0 kW commercial blender with a 2-litre BPA-free jar, 10 speed settings and a pulse mode. Warranty: 2 years on the motor."
+ },
+ {
+  "id": "hard-021",
+  "title": "SKU-7427V commercial blender specifications",
+  "text": "SKU-7427V is a 2.2 kW commercial blender with a 2-litre BPA-free jar, 8 speed settings and a pulse mode. Warranty: 3 years on the motor."
+ },
+ {
+  "id": "hard-022",
+  "title": "SKU-7427W commercial blender specifications",
+  "text": "SKU-7427W is a 2.2 kW commercial blender with a 3-litre BPA-free jar, 12 speed settings and a pulse mode. Warranty: 2 years on the motor."
+ },
+ {
+  "id": "hard-023",
+  "title": "SKU-7247X commercial blender specifications",
+  "text": "SKU-7247X is a 2.4 kW commercial blender with a 3-litre BPA-free jar, 10 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-024",
+  "title": "SKU-7247Y commercial blender specifications",
+  "text": "SKU-7247Y is a 2.0 kW commercial blender with a 4-litre BPA-free jar, 12 speed settings and a pulse mode. Warranty: 3 years on the motor."
+ },
+ {
+  "id": "hard-025",
+  "title": "SKU-7247Z commercial blender specifications",
+  "text": "SKU-7247Z is a 2.4 kW commercial blender with a 4-litre BPA-free jar, 8 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-026",
+  "title": "SKU-7247K commercial blender specifications",
+  "text": "SKU-7247K is a 2.4 kW commercial blender with a 2-litre BPA-free jar, 6 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-027",
+  "title": "SKU-7247V commercial blender specifications",
+  "text": "SKU-7247V is a 2.0 kW commercial blender with a 3-litre BPA-free jar, 12 speed settings and a pulse mode. Warranty: 3 years on the motor."
+ },
+ {
+  "id": "hard-028",
+  "title": "SKU-7247W commercial blender specifications",
+  "text": "SKU-7247W is a 1.8 kW commercial blender with a 5-litre BPA-free jar, 12 speed settings and a pulse mode. Warranty: 3 years on the motor."
+ },
+ {
+  "id": "hard-029",
+  "title": "SKU-7274X commercial blender specifications",
+  "text": "SKU-7274X is a 2.4 kW commercial blender with a 4-litre BPA-free jar, 6 speed settings and a pulse mode. Warranty: 3 years on the motor."
+ },
+ {
+  "id": "hard-030",
+  "title": "SKU-7274Y commercial blender specifications",
+  "text": "SKU-7274Y is a 1.8 kW commercial blender with a 4-litre BPA-free jar, 10 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-031",
+  "title": "SKU-7274Z commercial blender specifications",
+  "text": "SKU-7274Z is a 2.2 kW commercial blender with a 5-litre BPA-free jar, 8 speed settings and a pulse mode. Warranty: 2 years on the motor."
+ },
+ {
+  "id": "hard-032",
+  "title": "SKU-7274K commercial blender specifications",
+  "text": "SKU-7274K is a 1.8 kW commercial blender with a 4-litre BPA-free jar, 8 speed settings and a pulse mode. Warranty: 3 years on the motor."
+ },
+ {
+  "id": "hard-033",
+  "title": "SKU-7274V commercial blender specifications",
+  "text": "SKU-7274V is a 1.8 kW commercial blender with a 4-litre BPA-free jar, 8 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-034",
+  "title": "SKU-7274W commercial blender specifications",
+  "text": "SKU-7274W is a 2.2 kW commercial blender with a 3-litre BPA-free jar, 6 speed settings and a pulse mode. Warranty: 3 years on the motor."
+ },
+ {
+  "id": "hard-035",
+  "title": "SKU-7744X commercial blender specifications",
+  "text": "SKU-7744X is a 2.2 kW commercial blender with a 5-litre BPA-free jar, 6 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-036",
+  "title": "SKU-7744Y commercial blender specifications",
+  "text": "SKU-7744Y is a 2.2 kW commercial blender with a 4-litre BPA-free jar, 8 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-037",
+  "title": "SKU-7744Z commercial blender specifications",
+  "text": "SKU-7744Z is a 2.0 kW commercial blender with a 2-litre BPA-free jar, 6 speed settings and a pulse mode. Warranty: 3 years on the motor."
+ },
+ {
+  "id": "hard-038",
+  "title": "SKU-7744K commercial blender specifications",
+  "text": "SKU-7744K is a 2.4 kW commercial blender with a 2-litre BPA-free jar, 8 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-039",
+  "title": "SKU-7744V commercial blender specifications",
+  "text": "SKU-7744V is a 2.4 kW commercial blender with a 3-litre BPA-free jar, 10 speed settings and a pulse mode. Warranty: 3 years on the motor."
+ },
+ {
+  "id": "hard-040",
+  "title": "SKU-7744W commercial blender specifications",
+  "text": "SKU-7744W is a 2.4 kW commercial blender with a 3-litre BPA-free jar, 8 speed settings and a pulse mode. Warranty: 3 years on the motor."
+ },
+ {
+  "id": "hard-041",
+  "title": "SKU-7722X commercial blender specifications",
+  "text": "SKU-7722X is a 2.2 kW commercial blender with a 5-litre BPA-free jar, 10 speed settings and a pulse mode. Warranty: 2 years on the motor."
+ },
+ {
+  "id": "hard-042",
+  "title": "SKU-7722Y commercial blender specifications",
+  "text": "SKU-7722Y is a 2.4 kW commercial blender with a 2-litre BPA-free jar, 8 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-043",
+  "title": "SKU-7722Z commercial blender specifications",
+  "text": "SKU-7722Z is a 1.8 kW commercial blender with a 4-litre BPA-free jar, 6 speed settings and a pulse mode. Warranty: 3 years on the motor."
+ },
+ {
+  "id": "hard-044",
+  "title": "SKU-7722K commercial blender specifications",
+  "text": "SKU-7722K is a 2.0 kW commercial blender with a 3-litre BPA-free jar, 6 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-045",
+  "title": "SKU-7722V commercial blender specifications",
+  "text": "SKU-7722V is a 1.8 kW commercial blender with a 3-litre BPA-free jar, 6 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-046",
+  "title": "SKU-7722W commercial blender specifications",
+  "text": "SKU-7722W is a 2.2 kW commercial blender with a 2-litre BPA-free jar, 8 speed settings and a pulse mode. Warranty: 2 years on the motor."
+ },
+ {
+  "id": "hard-047",
+  "title": "SKU-7422X commercial blender specifications",
+  "text": "SKU-7422X is a 2.4 kW commercial blender with a 3-litre BPA-free jar, 8 speed settings and a pulse mode. Warranty: 3 years on the motor."
+ },
+ {
+  "id": "hard-048",
+  "title": "SKU-7422Y commercial blender specifications",
+  "text": "SKU-7422Y is a 2.4 kW commercial blender with a 3-litre BPA-free jar, 12 speed settings and a pulse mode. Warranty: 2 years on the motor."
+ },
+ {
+  "id": "hard-049",
+  "title": "SKU-7422Z commercial blender specifications",
+  "text": "SKU-7422Z is a 2.0 kW commercial blender with a 2-litre BPA-free jar, 6 speed settings and a pulse mode. Warranty: 3 years on the motor."
+ },
+ {
+  "id": "hard-050",
+  "title": "SKU-7422K commercial blender specifications",
+  "text": "SKU-7422K is a 2.4 kW commercial blender with a 4-litre BPA-free jar, 12 speed settings and a pulse mode. Warranty: 2 years on the motor."
+ },
+ {
+  "id": "hard-051",
+  "title": "SKU-7422V commercial blender specifications",
+  "text": "SKU-7422V is a 2.4 kW commercial blender with a 2-litre BPA-free jar, 6 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-052",
+  "title": "SKU-7422W commercial blender specifications",
+  "text": "SKU-7422W is a 2.4 kW commercial blender with a 4-litre BPA-free jar, 6 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-053",
+  "title": "SKU-7442X commercial blender specifications",
+  "text": "SKU-7442X is a 2.0 kW commercial blender with a 3-litre BPA-free jar, 12 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-054",
+  "title": "SKU-7442Y commercial blender specifications",
+  "text": "SKU-7442Y is a 2.4 kW commercial blender with a 3-litre BPA-free jar, 10 speed settings and a pulse mode. Warranty: 2 years on the motor."
+ },
+ {
+  "id": "hard-055",
+  "title": "SKU-7442Z commercial blender specifications",
+  "text": "SKU-7442Z is a 2.0 kW commercial blender with a 2-litre BPA-free jar, 12 speed settings and a pulse mode. Warranty: 3 years on the motor."
+ },
+ {
+  "id": "hard-056",
+  "title": "SKU-7442K commercial blender specifications",
+  "text": "SKU-7442K is a 1.8 kW commercial blender with a 2-litre BPA-free jar, 6 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-057",
+  "title": "SKU-7442V commercial blender specifications",
+  "text": "SKU-7442V is a 2.0 kW commercial blender with a 3-litre BPA-free jar, 12 speed settings and a pulse mode. Warranty: 2 years on the motor."
+ },
+ {
+  "id": "hard-058",
+  "title": "SKU-7442W commercial blender specifications",
+  "text": "SKU-7442W is a 2.4 kW commercial blender with a 3-litre BPA-free jar, 12 speed settings and a pulse mode. Warranty: 1 years on the motor."
+ },
+ {
+  "id": "hard-059",
+  "title": "Error ERR-5010",
+  "text": "ERR-5010 is raised by the orders service when a request fails. Retry after 60 seconds. If it continues, escalate to the platform team."
+ },
+ {
+  "id": "hard-060",
+  "title": "Error ERR-5011",
+  "text": "ERR-5011 is raised by the login service when a request fails. Retry after 30 seconds. If it continues, escalate to the security team."
+ },
+ {
+  "id": "hard-061",
+  "title": "Error ERR-5012",
+  "text": "ERR-5012 is raised by the search service when a request fails. Retry after 60 seconds. If it continues, escalate to the security team."
+ },
+ {
+  "id": "hard-062",
+  "title": "Error ERR-5013",
+  "text": "ERR-5013 is raised by the orders service when a request fails. Retry after 20 seconds. If it continues, escalate to the data team."
+ },
+ {
+  "id": "hard-063",
+  "title": "Error ERR-5014",
+  "text": "ERR-5014 is raised by the orders service when a request fails. Retry after 10 seconds. If it continues, escalate to the platform team."
+ },
+ {
+  "id": "hard-064",
+  "title": "Error ERR-5015",
+  "text": "ERR-5015 is raised by the search service when a request fails. Retry after 10 seconds. If it continues, escalate to the platform team."
+ },
+ {
+  "id": "hard-065",
+  "title": "Error ERR-5016",
+  "text": "ERR-5016 is raised by the reporting service when a request fails. Retry after 60 seconds. If it continues, escalate to the backend team."
+ },
+ {
+  "id": "hard-066",
+  "title": "Error ERR-5017",
+  "text": "ERR-5017 is raised by the billing service when a request fails. Retry after 10 seconds. If it continues, escalate to the backend team."
+ },
+ {
+  "id": "hard-067",
+  "title": "Error ERR-5018",
+  "text": "ERR-5018 is raised by the billing service when a request fails. Retry after 10 seconds. If it continues, escalate to the backend team."
+ },
+ {
+  "id": "hard-068",
+  "title": "Error ERR-5019",
+  "text": "ERR-5019 is raised by the login service when a request fails. Retry after 10 seconds. If it continues, escalate to the backend team."
+ },
+ {
+  "id": "hard-069",
+  "title": "Error ERR-5020",
+  "text": "ERR-5020 is raised by the reporting service when a request fails. Retry after 10 seconds. If it continues, escalate to the platform team."
+ },
+ {
+  "id": "hard-070",
+  "title": "Error ERR-5021",
+  "text": "ERR-5021 is raised by the login service when a request fails. Retry after 30 seconds. If it continues, escalate to the data team."
+ },
+ {
+  "id": "hard-071",
+  "title": "Error ERR-5022",
+  "text": "ERR-5022 is raised by the orders service when a request fails. Retry after 30 seconds. If it continues, escalate to the backend team."
+ },
+ {
+  "id": "hard-072",
+  "title": "Error ERR-5023",
+  "text": "ERR-5023 is raised by the search service when a request fails. Retry after 60 seconds. If it continues, escalate to the backend team."
+ },
+ {
+  "id": "hard-073",
+  "title": "Error ERR-5024",
+  "text": "ERR-5024 is raised by the search service when a request fails. Retry after 60 seconds. If it continues, escalate to the data team."
+ },
+ {
+  "id": "hard-074",
+  "title": "Error ERR-5025",
+  "text": "ERR-5025 is raised by the billing service when a request fails. Retry after 10 seconds. If it continues, escalate to the security team."
+ },
+ {
+  "id": "hard-075",
+  "title": "Error ERR-5026",
+  "text": "ERR-5026 is raised by the reporting service when a request fails. Retry after 10 seconds. If it continues, escalate to the platform team."
+ },
+ {
+  "id": "hard-076",
+  "title": "Error ERR-5027",
+  "text": "ERR-5027 is raised by the reporting service when a request fails. Retry after 20 seconds. If it continues, escalate to the data team."
+ },
+ {
+  "id": "hard-077",
+  "title": "Error ERR-5028",
+  "text": "ERR-5028 is raised by the orders service when a request fails. Retry after 30 seconds. If it continues, escalate to the platform team."
+ },
+ {
+  "id": "hard-078",
+  "title": "Error ERR-5029",
+  "text": "ERR-5029 is raised by the orders service when a request fails. Retry after 30 seconds. If it continues, escalate to the data team."
+ },
+ {
+  "id": "hard-079",
+  "title": "Error ERR-5030",
+  "text": "ERR-5030 is raised by the orders service when a request fails. Retry after 60 seconds. If it continues, escalate to the data team."
+ },
+ {
+  "id": "hard-080",
+  "title": "Error ERR-5031",
+  "text": "ERR-5031 is raised by the reporting service when a request fails. Retry after 10 seconds. If it continues, escalate to the data team."
+ },
+ {
+  "id": "hard-081",
+  "title": "Error ERR-5032",
+  "text": "ERR-5032 is raised by the billing service when a request fails. Retry after 20 seconds. If it continues, escalate to the data team."
+ },
+ {
+  "id": "hard-082",
+  "title": "Error ERR-5033",
+  "text": "ERR-5033 is raised by the billing service when a request fails. Retry after 10 seconds. If it continues, escalate to the backend team."
+ },
+ {
+  "id": "hard-083",
+  "title": "Error ERR-5034",
+  "text": "ERR-5034 is raised by the search service when a request fails. Retry after 30 seconds. If it continues, escalate to the backend team."
+ },
+ {
+  "id": "hard-084",
+  "title": "Error ERR-5035",
+  "text": "ERR-5035 is raised by the search service when a request fails. Retry after 20 seconds. If it continues, escalate to the data team."
+ },
+ {
+  "id": "hard-085",
+  "title": "Error ERR-5036",
+  "text": "ERR-5036 is raised by the reporting service when a request fails. Retry after 60 seconds. If it continues, escalate to the data team."
+ },
+ {
+  "id": "hard-086",
+  "title": "Error ERR-5037",
+  "text": "ERR-5037 is raised by the billing service when a request fails. Retry after 10 seconds. If it continues, escalate to the security team."
+ },
+ {
+  "id": "hard-087",
+  "title": "Error ERR-5038",
+  "text": "ERR-5038 is raised by the search service when a request fails. Retry after 10 seconds. If it continues, escalate to the platform team."
+ },
+ {
+  "id": "hard-088",
+  "title": "Error ERR-5039",
+  "text": "ERR-5039 is raised by the search service when a request fails. Retry after 20 seconds. If it continues, escalate to the data team."
+ },
+ {
+  "id": "hard-089",
+  "title": "Error ERR-5040",
+  "text": "ERR-5040 is raised by the orders service when a request fails. Retry after 60 seconds. If it continues, escalate to the security team."
+ },
+ {
+  "id": "hard-090",
+  "title": "Error ERR-5041",
+  "text": "ERR-5041 is raised by the reporting service when a request fails. Retry after 10 seconds. If it continues, escalate to the platform team."
+ },
+ {
+  "id": "hard-091",
+  "title": "Error ERR-5042",
+  "text": "ERR-5042 is raised by the billing service when a request fails. Retry after 20 seconds. If it continues, escalate to the platform team."
+ },
+ {
+  "id": "hard-092",
+  "title": "Error ERR-5043",
+  "text": "ERR-5043 is raised by the search service when a request fails. Retry after 20 seconds. If it continues, escalate to the security team."
+ },
+ {
+  "id": "hard-093",
+  "title": "Error ERR-5044",
+  "text": "ERR-5044 is raised by the orders service when a request fails. Retry after 10 seconds. If it continues, escalate to the data team."
+ },
+ {
+  "id": "hard-094",
+  "title": "Error ERR-5045",
+  "text": "ERR-5045 is raised by the search service when a request fails. Retry after 10 seconds. If it continues, escalate to the data team."
+ },
+ {
+  "id": "hard-095",
+  "title": "Error ERR-5046",
+  "text": "ERR-5046 is raised by the orders service when a request fails. Retry after 20 seconds. If it continues, escalate to the platform team."
+ },
+ {
+  "id": "hard-096",
+  "title": "Error ERR-5047",
+  "text": "ERR-5047 is raised by the search service when a request fails. Retry after 60 seconds. If it continues, escalate to the backend team."
+ },
+ {
+  "id": "hard-097",
+  "title": "Error ERR-5048",
+  "text": "ERR-5048 is raised by the orders service when a request fails. Retry after 20 seconds. If it continues, escalate to the backend team."
+ },
+ {
+  "id": "hard-098",
+  "title": "Error ERR-5049",
+  "text": "ERR-5049 is raised by the login service when a request fails. Retry after 10 seconds. If it continues, escalate to the backend team."
+ },
+ {
+  "id": "hard-099",
+  "title": "Project PRJ-1043 status",
+  "text": "PRJ-1043 is led by Meera with a budget of 40 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in April."
+ },
+ {
+  "id": "hard-100",
+  "title": "Project PRJ-1044 status",
+  "text": "PRJ-1044 is led by Meera with a budget of 20 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in March."
+ },
+ {
+  "id": "hard-101",
+  "title": "Project PRJ-1045 status",
+  "text": "PRJ-1045 is led by Daniel with a budget of 10 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in June."
+ },
+ {
+  "id": "hard-102",
+  "title": "Project PRJ-1046 status",
+  "text": "PRJ-1046 is led by Ravi with a budget of 20 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in June."
+ },
+ {
+  "id": "hard-103",
+  "title": "Project PRJ-1047 status",
+  "text": "PRJ-1047 is led by Meera with a budget of 30 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in April."
+ },
+ {
+  "id": "hard-104",
+  "title": "Project PRJ-1048 status",
+  "text": "PRJ-1048 is led by Ravi with a budget of 10 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in April."
+ },
+ {
+  "id": "hard-105",
+  "title": "Project PRJ-1049 status",
+  "text": "PRJ-1049 is led by Daniel with a budget of 30 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in May."
+ },
+ {
+  "id": "hard-106",
+  "title": "Project PRJ-1050 status",
+  "text": "PRJ-1050 is led by Asha with a budget of 30 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in May."
+ },
+ {
+  "id": "hard-107",
+  "title": "Project PRJ-1051 status",
+  "text": "PRJ-1051 is led by Fatima with a budget of 40 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in July."
+ },
+ {
+  "id": "hard-108",
+  "title": "Project PRJ-1052 status",
+  "text": "PRJ-1052 is led by Meera with a budget of 10 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in March."
+ },
+ {
+  "id": "hard-109",
+  "title": "Project PRJ-1053 status",
+  "text": "PRJ-1053 is led by Meera with a budget of 20 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in July."
+ },
+ {
+  "id": "hard-110",
+  "title": "Project PRJ-1054 status",
+  "text": "PRJ-1054 is led by Meera with a budget of 10 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in March."
+ },
+ {
+  "id": "hard-111",
+  "title": "Project PRJ-1055 status",
+  "text": "PRJ-1055 is led by Fatima with a budget of 40 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in May."
+ },
+ {
+  "id": "hard-112",
+  "title": "Project PRJ-1056 status",
+  "text": "PRJ-1056 is led by Meera with a budget of 40 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in July."
+ },
+ {
+  "id": "hard-113",
+  "title": "Project PRJ-1057 status",
+  "text": "PRJ-1057 is led by Fatima with a budget of 10 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in June."
+ },
+ {
+  "id": "hard-114",
+  "title": "Project PRJ-1058 status",
+  "text": "PRJ-1058 is led by Fatima with a budget of 20 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in May."
+ },
+ {
+  "id": "hard-115",
+  "title": "Project PRJ-1059 status",
+  "text": "PRJ-1059 is led by Asha with a budget of 40 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in March."
+ },
+ {
+  "id": "hard-116",
+  "title": "Project PRJ-1060 status",
+  "text": "PRJ-1060 is led by Fatima with a budget of 20 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in May."
+ },
+ {
+  "id": "hard-117",
+  "title": "Project PRJ-1061 status",
+  "text": "PRJ-1061 is led by Daniel with a budget of 10 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in May."
+ },
+ {
+  "id": "hard-118",
+  "title": "Project PRJ-1062 status",
+  "text": "PRJ-1062 is led by Fatima with a budget of 30 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in March."
+ },
+ {
+  "id": "hard-119",
+  "title": "Project PRJ-1063 status",
+  "text": "PRJ-1063 is led by Meera with a budget of 30 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in June."
+ },
+ {
+  "id": "hard-120",
+  "title": "Project PRJ-1064 status",
+  "text": "PRJ-1064 is led by Meera with a budget of 40 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in May."
+ },
+ {
+  "id": "hard-121",
+  "title": "Project PRJ-1065 status",
+  "text": "PRJ-1065 is led by Fatima with a budget of 20 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in April."
+ },
+ {
+  "id": "hard-122",
+  "title": "Project PRJ-1066 status",
+  "text": "PRJ-1066 is led by Daniel with a budget of 40 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in April."
+ },
+ {
+  "id": "hard-123",
+  "title": "Project PRJ-1067 status",
+  "text": "PRJ-1067 is led by Fatima with a budget of 30 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in June."
+ },
+ {
+  "id": "hard-124",
+  "title": "Project PRJ-1068 status",
+  "text": "PRJ-1068 is led by Fatima with a budget of 10 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in May."
+ },
+ {
+  "id": "hard-125",
+  "title": "Project PRJ-1069 status",
+  "text": "PRJ-1069 is led by Meera with a budget of 20 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in June."
+ },
+ {
+  "id": "hard-126",
+  "title": "Project PRJ-1070 status",
+  "text": "PRJ-1070 is led by Fatima with a budget of 30 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in June."
+ },
+ {
+  "id": "hard-127",
+  "title": "Project PRJ-1071 status",
+  "text": "PRJ-1071 is led by Daniel with a budget of 40 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in April."
+ },
+ {
+  "id": "hard-128",
+  "title": "Project PRJ-1072 status",
+  "text": "PRJ-1072 is led by Fatima with a budget of 40 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in April."
+ },
+ {
+  "id": "hard-129",
+  "title": "Project PRJ-1073 status",
+  "text": "PRJ-1073 is led by Asha with a budget of 30 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in July."
+ },
+ {
+  "id": "hard-130",
+  "title": "Project PRJ-1074 status",
+  "text": "PRJ-1074 is led by Fatima with a budget of 30 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in March."
+ },
+ {
+  "id": "hard-131",
+  "title": "Project PRJ-1075 status",
+  "text": "PRJ-1075 is led by Ravi with a budget of 30 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in April."
+ },
+ {
+  "id": "hard-132",
+  "title": "Project PRJ-1076 status",
+  "text": "PRJ-1076 is led by Ravi with a budget of 20 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in March."
+ },
+ {
+  "id": "hard-133",
+  "title": "Project PRJ-1077 status",
+  "text": "PRJ-1077 is led by Asha with a budget of 20 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in June."
+ },
+ {
+  "id": "hard-134",
+  "title": "Project PRJ-1078 status",
+  "text": "PRJ-1078 is led by Fatima with a budget of 10 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in June."
+ },
+ {
+  "id": "hard-135",
+  "title": "Project PRJ-1079 status",
+  "text": "PRJ-1079 is led by Daniel with a budget of 20 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in June."
+ },
+ {
+  "id": "hard-136",
+  "title": "Project PRJ-1080 status",
+  "text": "PRJ-1080 is led by Daniel with a budget of 40 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in April."
+ },
+ {
+  "id": "hard-137",
+  "title": "Project PRJ-1081 status",
+  "text": "PRJ-1081 is led by Ravi with a budget of 10 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in March."
+ },
+ {
+  "id": "hard-138",
+  "title": "Project PRJ-1082 status",
+  "text": "PRJ-1082 is led by Daniel with a budget of 20 lakh rupees. Phase 1 is complete; phase 2 is planned to go live in April."
+ }
+]

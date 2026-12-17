@@ -1,0 +1,16 @@
+__pycache__/
+.venv/
+*.pyc
+
+# Environment variables
+.env
+.env.*
+
+# IDE settings
+.vscode/
+
+# Generated files
+*.log
+
+# LinkedIn post
+LINKEDIN_POST.md

@@ -1,0 +1,31 @@
+query,type,relevant,Vector,BM25,Hybrid,BM25 before fix,Hybrid before fix
+SKU-7422W specifications,keyword,hard-052,2,1,1,1,1
+SKU-7722V specifications,keyword,hard-045,1,1,1,1,1
+SKU-7274W specifications,keyword,hard-034,1,1,1,1,1
+SKU-7274Y specifications,keyword,hard-030,1,1,1,1,1
+ERR-5013,keyword,hard-062,6,1,1,1,1
+ERR-5045,keyword,hard-094,1,1,1,1,1
+ERR-5025,keyword,hard-074,3,1,2,1,2
+PRJ-1050 status,keyword,hard-106,7,1,1,1,3
+PRJ-1072 status,keyword,hard-128,8,1,1,1,3
+PRJ-1051 status,keyword,hard-107,8,1,1,1,3
+How do I authenticate?,semantic,kb-01,1,not found,1,160,17
+How do I get paid back for a work trip?,semantic,kb-16,1,2,1,3,1
+Am I allowed to do my job remotely on Fridays?,semantic,kb-17,1,not found,1,2,1
+How much holiday time off am I entitled to?,semantic,kb-18,1,1,1,3,1
+"My computer is broken, can I get a new one?",semantic,kb-19,1,not found,3,106,3
+How long do we keep old server records?,semantic,kb-22,1,1,1,2,1
+Can someone who uses a wheelchair get into the building?,semantic,kb-11,1,1,1,1,1
+Do I have to take a course on privacy rules every year?,semantic,kb-12,1,not found,4,4,2
+What paperwork does a new supplier have to hand in?,semantic,kb-14,1,3,1,4,2
+How quickly are accounts finalised after a month finishes?,semantic,kb-15,1,1,1,4,1
+What is the jar size of SKU-7422W?,mixed,hard-052,2,1,1,1,1
+How much liquid fits in the SKU-7274Y?,mixed,hard-030,5,1,1,1,1
+How powerful is the SKU-7722Z?,mixed,hard-043,1,1,1,1,1
+How long is the SKU-7274W motor covered for?,mixed,hard-034,1,1,1,2,1
+How long should I wait before trying again after ERR-5045?,mixed,hard-094,1,1,1,1,1
+Who should I contact about ERR-5048?,mixed,hard-097,15,1,4,1,4
+Which service causes ERR-5030?,mixed,hard-079,1,1,1,1,1
+Who is in charge of PRJ-1071?,mixed,hard-127,1,1,1,1,1
+When will PRJ-1082 be finished?,mixed,hard-138,1,1,1,1,1
+How much money does PRJ-1075 have?,mixed,hard-131,2,1,1,1,1
